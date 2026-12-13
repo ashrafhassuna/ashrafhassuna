@@ -1,26 +1,47 @@
-<h1 align="center" dir="rtl">أشرف حسونة</h1>
-<p align="center" dir="ltr"><strong>General Accountant · Odoo Implementation</strong></p>
-<p align="center" dir="rtl">من دورة الحسابات لإعدادات وتقارير يقدر الفريق يستخدمها.</p>
-<p align="center" dir="ltr"><a href="https://ashrafhassuna.github.io/">↗ Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ashrafhassuna">LinkedIn</a></p>
+<p align="center"><img src="./profile-banner.svg" width="100%" alt="Ashraf Hassuna | General Accountant and Odoo Implementer"></p>
 
-<h2 dir="rtl">شغلي في لمحة</h2>
-<table dir="rtl" width="100%">
-<tbody>
-<tr>
-<td width="50%" valign="top" dir="rtl"><strong>▤ تنفيذ Odoo</strong><br>الحسابات والأرصدة الافتتاحية وتدريب الفريق.</td>
-<td width="50%" valign="top" dir="rtl"><strong>▦ Omaly</strong><br>توزيع العمالة على المصانع ومتابعة العهد.</td>
-</tr>
-<tr>
-<td width="50%" valign="top" dir="rtl"><strong>⇄ Shopify مع Odoo</strong><br>ربط الطلبات بـ Odoo Studio وServer Actions.</td>
-<td width="50%" valign="top" dir="rtl"><strong>▶ أودو من الصفر</strong><br>شروحات Odoo بالعربي، منها شجرة الحسابات.</td>
-</tr>
-</tbody>
-</table>
+<p align="center" dir="ltr"><img src="https://img.shields.io/badge/General%20Accountant-354257?style=flat" alt="General Accountant">
+<img src="https://img.shields.io/badge/Odoo%20Implementation-714B67?style=flat" alt="Odoo Implementation"></p>
 
-<h2 dir="rtl">الأدوات</h2>
+<p dir="rtl" align="center">بنفّذ Odoo من شجرة الحسابات والأرصدة الافتتاحية لحد التقارير وتدريب الفريق.</p>
+
+<h2 dir="rtl">الأدوات اللي بشتغل بيها</h2>
 
 <p align="center" dir="ltr"><img src="https://img.shields.io/badge/Odoo-714B67?style=flat&amp;logo=odoo&amp;logoColor=white" alt="Odoo">
 <img src="https://img.shields.io/badge/Odoo%20Studio-714B67?style=flat&amp;logo=odoo&amp;logoColor=white" alt="Odoo Studio">
 <img src="https://img.shields.io/badge/Shopify-3B5E17?style=flat&amp;logo=shopify&amp;logoColor=white" alt="Shopify">
 <img src="https://img.shields.io/badge/Excel-217346?style=flat" alt="Excel">
-<img src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub"></p>
+<img src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Firebase-B54708?style=flat&amp;logo=firebase&amp;logoColor=white" alt="Firebase"></p>
+
+<h2 dir="rtl">مشاريع مختارة</h2>
+
+<table dir="rtl" width="100%">
+<thead><tr><th>المشروع</th><th>التفاصيل</th></tr></thead>
+<tbody>
+<tr><td><strong>Omaly</strong></td><td>نظام لإدارة توريد العمالة وتوزيعها على المصانع ومتابعة العهد.<br><code>HTML</code> · <code>JS</code> · <code>Firebase</code></td></tr>
+<tr><td><a href="https://ashrafhassuna.github.io/">موقع البورتفوليو</a></td><td>عرض لشغلي في تنفيذ Odoo والنظم المالية.</td></tr>
+<tr><td><strong>Shopify مع Odoo</strong></td><td>ربط الطلبات بـ Odoo Studio وServer Actions.<br><strong>قيد التطوير</strong></td></tr>
+</tbody>
+</table>
+
+<h2 dir="rtl">الخدمات</h2>
+<ul dir="rtl">
+<li>تنفيذ Odoo وإعداد دورة العمل</li>
+<li>شجرة الحسابات والأرصدة الافتتاحية</li>
+<li>التقارير المالية</li>
+<li>ربط Shopify مع Odoo</li>
+<li>لوحات متابعة على Excel</li>
+<li>تدريب الفريق على استخدام Odoo</li>
+</ul>
+
+<h2 dir="rtl">أودو من الصفر</h2>
+<p dir="rtl">شروحات Odoo بالعربي، منها حلقة عن شجرة الحسابات.</p>
+
+<h2 align="center">Let's Connect</h2>
+
+<p align="center" dir="ltr"><a href="https://ashrafhassuna.github.io/"><img src="https://img.shields.io/badge/Portfolio-354257?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ashrafhassuna"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://github.com/ashrafhassuna"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a></p>
+
+<p align="center"><img src="./profile-footer.svg" width="100%" alt=""></p>
