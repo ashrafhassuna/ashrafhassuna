@@ -35,8 +35,8 @@
 <li>تدريب الفريق على استخدام Odoo</li>
 </ul>
 
-<h2 dir="rtl">أودو من الصفر</h2>
-<p dir="rtl">شروحات Odoo بالعربي، منها حلقة عن شجرة الحسابات.</p>
+<h2 dir="rtl">شروحات Odoo بالعربي على يوتيوب</h2>
+<p dir="rtl"><a href="https://www.youtube.com/@Ashrafhassuna"><img src="https://img.shields.io/badge/YouTube-CC0000?style=flat&amp;logo=youtube&amp;logoColor=white" alt="قناة أشرف حسونة على يوتيوب"></a></p>
 
 <h2 align="center">Let's Connect</h2>
 
