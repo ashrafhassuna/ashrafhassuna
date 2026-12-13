@@ -16,14 +16,17 @@
 
 <h2 dir="rtl">مشاريع مختارة</h2>
 
-<table dir="rtl" width="100%">
-<thead><tr><th>المشروع</th><th>التفاصيل</th></tr></thead>
-<tbody>
-<tr><td><strong>Omaly</strong></td><td>نظام لإدارة توريد العمالة وتوزيعها على المصانع ومتابعة العهد.<br><code>HTML</code> · <code>JS</code> · <code>Firebase</code></td></tr>
-<tr><td><a href="https://ashrafhassuna.github.io/">موقع البورتفوليو</a></td><td>عرض لشغلي في تنفيذ Odoo والنظم المالية.</td></tr>
-<tr><td><strong>Shopify مع Odoo</strong></td><td>ربط الطلبات بـ Odoo Studio وServer Actions.<br><strong>قيد التطوير</strong></td></tr>
-</tbody>
-</table>
+<p dir="rtl"><strong>Omaly</strong><br>
+نظام لإدارة توريد العمالة وتوزيعها على المصانع ومتابعة العهد.<br>
+<code>HTML</code> &nbsp; <code>JS</code> &nbsp; <code>Firebase</code></p>
+
+<p dir="rtl"><strong>موقع البورتفوليو</strong><br>
+عرض لشغلي في تنفيذ Odoo والنظم المالية.<br>
+<code>GitHub Pages</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code></p>
+
+<p dir="rtl"><strong>Shopify مع Odoo</strong><br>
+ربط الطلبات بـ Odoo Studio وServer Actions. <strong>قيد التطوير</strong><br>
+<code>Shopify</code> &nbsp; <code>Odoo Studio</code> &nbsp; <code>Server Actions</code></p>
 
 <h2 dir="rtl">الخدمات</h2>
 <ul dir="rtl">
