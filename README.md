@@ -20,10 +20,6 @@
 نظام لإدارة توريد العمالة وتوزيعها على المصانع ومتابعة العهد.<br>
 <code>HTML</code> &nbsp; <code>JS</code> &nbsp; <code>Firebase</code></p>
 
-<p dir="rtl"><strong>موقع البورتفوليو</strong><br>
-عرض لشغلي في تنفيذ Odoo والنظم المالية.<br>
-<code>GitHub Pages</code> &nbsp; <code>HTML</code> &nbsp; <code>CSS</code></p>
-
 <p dir="rtl"><strong>Shopify مع Odoo</strong><br>
 ربط الطلبات بـ Odoo Studio وServer Actions. <strong>قيد التطوير</strong><br>
 <code>Shopify</code> &nbsp; <code>Odoo Studio</code> &nbsp; <code>Server Actions</code></p>
