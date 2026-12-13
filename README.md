@@ -3,9 +3,9 @@
 <p align="center" dir="ltr"><img src="https://img.shields.io/badge/General%20Accountant-354257?style=flat" alt="General Accountant">
 <img src="https://img.shields.io/badge/Odoo%20Implementation-714B67?style=flat" alt="Odoo Implementation"></p>
 
-<p dir="rtl" align="center">بنفّذ Odoo من شجرة الحسابات والأرصدة الافتتاحية لحد التقارير وتدريب الفريق.</p>
+<p align="center">I implement Odoo, from setting up the chart of accounts and opening balances to building reports and training teams.</p>
 
-<h2 dir="rtl">الأدوات اللي بشتغل بيها</h2>
+<h2>Tech Stack</h2>
 
 <p align="center" dir="ltr"><img src="https://img.shields.io/badge/Odoo-714B67?style=flat&amp;logo=odoo&amp;logoColor=white" alt="Odoo">
 <img src="https://img.shields.io/badge/Odoo%20Studio-714B67?style=flat&amp;logo=odoo&amp;logoColor=white" alt="Odoo Studio">
@@ -14,28 +14,30 @@
 <img src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub">
 <img src="https://img.shields.io/badge/Firebase-B54708?style=flat&amp;logo=firebase&amp;logoColor=white" alt="Firebase"></p>
 
-<h2 dir="rtl">مشاريع مختارة</h2>
+<h2>Projects</h2>
 
-<p dir="rtl"><strong>Omaly</strong><br>
-نظام لإدارة توريد العمالة وتوزيعها على المصانع ومتابعة العهد.<br>
+<p><strong>Omaly</strong><br>
+A system for managing staffing, assigning workers to factories, and tracking equipment issued to workers.<br>
 <code>HTML</code> &nbsp; <code>JS</code> &nbsp; <code>Firebase</code></p>
 
-<p dir="rtl"><strong>Shopify مع Odoo</strong><br>
-ربط الطلبات بـ Odoo Studio وServer Actions. <strong>قيد التطوير</strong><br>
+<hr>
+
+<p><strong>Shopify to Odoo Connector</strong><br>
+An order integration built with Odoo Studio and Server Actions. <strong>In development</strong><br>
 <code>Shopify</code> &nbsp; <code>Odoo Studio</code> &nbsp; <code>Server Actions</code></p>
 
-<h2 dir="rtl">الخدمات</h2>
-<ul dir="rtl">
-<li>تنفيذ Odoo وإعداد دورة العمل</li>
-<li>شجرة الحسابات والأرصدة الافتتاحية</li>
-<li>التقارير المالية</li>
-<li>ربط Shopify مع Odoo</li>
-<li>لوحات متابعة على Excel</li>
-<li>تدريب الفريق على استخدام Odoo</li>
+<h2>Services</h2>
+<ul>
+<li>Odoo implementation and workflow setup</li>
+<li>Chart of accounts and opening balances</li>
+<li>Financial reporting</li>
+<li>Shopify to Odoo integration</li>
+<li>Excel dashboards</li>
+<li>Odoo team training</li>
 </ul>
 
-<h2 dir="rtl">شروحات Odoo بالعربي على يوتيوب</h2>
-<p dir="rtl"><a href="https://www.youtube.com/@Ashrafhassuna"><img src="https://img.shields.io/badge/YouTube-CC0000?style=flat&amp;logo=youtube&amp;logoColor=white" alt="قناة أشرف حسونة على يوتيوب"></a></p>
+<h2>Odoo Tutorials in Arabic</h2>
+<p><a href="https://www.youtube.com/@Ashrafhassuna"><img src="https://img.shields.io/badge/YouTube-CC0000?style=flat&amp;logo=youtube&amp;logoColor=white" alt="Ashraf Hassuna's YouTube channel"></a></p>
 
 <h2 align="center">Let's Connect</h2>
 
